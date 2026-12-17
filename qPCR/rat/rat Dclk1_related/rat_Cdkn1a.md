@@ -7,7 +7,7 @@ Cdkn1a is widely reported in aging and used as a scenescence marker.
 - Product length: 215 bp
 
 # Design details
-1. Go to GenBank (https://www.ncbi.nlm.nih.gov/gene/114851) to review Cdkn1a isoforms. We can see that hte protein coding regions are shared between all isoforms (clicking into NM_080782.6, from 145-639bp).
+1. Go to GenBank (https://www.ncbi.nlm.nih.gov/gene/114851) to review Cdkn1a isoforms. We can see that the protein coding regions are shared between all isoforms (clicking into NM_080782.6, from 145-639bp).
 2. Go to Primer Blast, input the following. Note that we might need to tweak intro/exon-spanning settings to find the best primer-pairs.
    - Template: NM_080782.6. Range: 145-639bp
     - Product size: 80-250
